@@ -1,0 +1,636 @@
+[
+  {
+    "ID": 1,
+    "Name": "Tony stark",
+    "Alias": "Iron-man, Ironman",
+    "Universe": "Marvel",
+    "Power_level": "95",
+    "Equipment": "AI assistant, Money, Armor, Tecnology",
+    "Species": "Human ",
+    "Movies": ["Iron Man 1, Iron Man 2, Avengers, Avengers Age of Ultron, Avengers: Infinty War, Avengers: Endgame"],
+    "Debut_year": "1963"
+  },
+  {
+    "ID": 2,
+    "Name": "Darth Vader",
+    "Alias": "Anakin Skywalker",
+    "Universe": "Star Wars",
+    "Power_level": 95,
+    "Equipment": "Lightsaber, Armor, Force, Telekinesis",
+    "Species": "Human",
+    "Movies": ["A New Hope", "The Empire Strikes Back", "Return of the Jedi", "Revenge of the Sith", "Attack of the Clones"],
+    "Debut_year": 1977
+  },
+  {
+    "ID": 3,
+    "Name": "Harry Potter",
+    "Alias": "The Boy Who Lived",
+    "Universe": "Wizarding world ",
+    "Power_level": "N/A",
+    "Equipment": "Wand, Cloak, Owl",
+    "Species": "Human",
+    "Movies": ["Sorcerer's Stone","Chamber of secrets","Prisoner of azkaban", "Goblet of Fire", "Order of the Phoenix", "Half-Blood Prince", "Deathly Hallows(Part 1) Deathly Hallows (Part 2)"],
+    "Debut_year": 1997
+  },
+  {
+    "ID": 4,
+    "Name": "Peter Parker",
+    "Alias": "Spider-man, Spiderman",
+    "Universe": "MARVEL",
+    "Power_level": 90,
+    "Equipment": "Tech Suit, Web-shooters, Web-fluid, Impact Webbing, Web-Bomb, Spider-Drone", 
+    "Species": "Genetically Modified Human",
+    "Movies": ["Sam Raimi's trilogy, Marc Webb's The Amazing Spider-Man duology, Spider-Man: Homecoming, Spider- Man: Far From Home, Spider-Man: No Way Home"],   
+    "Debut_year": "1962"
+  },
+  {
+    "ID": 5,
+    "Name": "Master Chief",
+    "Alias": "John-117",
+    "Universe": "HALO",
+    "Power_level": "100",
+    "Equipment": ["Mjolnir armor", "Assault rifle", "Grappleshot", "Overshield", "Energy Shields", "Neural Interface"],
+    "Species": "Human",
+    "Movies": "Halo: Nightfall, Halo Legends",
+    "Debut_year": "2001"
+  },
+  {
+    "ID": 6,
+    "Name": "Gandalf the Grey",
+    "Universe": "Middle-Earth",
+    "Power_level": 93,
+    "Equipment": "Staff, Sword, Horse, Wizard Staff, Grey Cloak", 
+    "Species": "Maia",
+    "Movies": ["The Fellowship of the Ring", "The Two Towers", "The Return of the King"],
+    "Debut_year": "1954"
+  },
+  {
+    "ID": 7,
+    "Name": "Batman",
+    "universe": "DC",
+    "powerlevel": "85",
+    "equipment": ["Batsuit","batmobile","Money"],
+    "species": "Human",
+    "movies": ["The Dark Knight","Batman Begins","The Batman"],
+    "debut_year": "1939"
+  },
+  {
+
+    "ID": 10,
+    "Name": "Geralt Of Rivia",
+    "Universe": "witcher universe",
+    "Power_level": 90,
+    "Equipment": "Silver Sword, Steel Sword, Potions, Signs",
+    "Species": "mutant (human)",
+    "Movies": null,
+    "Debut_year": "2007"
+  },
+  {
+    "ID": 11,
+    "Name": "Son Goku",
+    "Universe": "Dragon Ball ",
+    "Power_level": "over 9000",
+    "Equipment": ["Power pole","Nimbus"],
+    "Species": "Saiyan",
+    "Movies": "Dragon Ball Super: Broly",
+    "Debut_year": "1984"
+  },
+  {
+    "ID": 12,
+    "Name": "Vegeta",
+    "Universe": "Dragon Ball Z, Dragon Ball Super",
+    "Power_level": "Indefinite",
+    "Equipment": "Armor Saiyajin, Scouter, Final Flash, Big Bang Attack, Scouter, Potara", 
+    "Species": "Saiyajin",
+    "Movies": ["Resurrection F", "Broly", "Battle of Gods"],
+    "Debut_year": 1984
+  },
+  {
+    "ID": 13,
+    "Name": "Link",
+    "Universe": "Legend of Zelda",
+    "Power_level": "88",
+    "Equipment": "Master Sword,Shield, Ocarina, Arrows, Climbing Equipment",
+    "Species": "Hylian",
+    "Movies": "Null",
+    "Game" : "Zelda",
+    "Debut_year": "1986"
+  },
+  {
+    "ID": 14,
+    "Name": "Princess Zelda",
+    "Universe": "Legend of Zelda",
+    "Power_level": "70",
+    "Equipment": "Wisdom, Magic, bow, Sheikah Slate, Light Arrows", 
+    "Species": "Hylian",
+    "Movies": "Null",
+    "Game": "Zelda",
+    "Debut_year": 1986
+  },
+  {
+    "ID": 16,
+    "Name": "Mario",
+    "Universe": "Nintendo",
+    "Power_level": "75",
+    "Equipment": "Hat, Moustache, Jump, Lazy Shell, Super Suit", 
+    "Species": "Human",
+    "Game": "Mario",
+    "Movies": ["Super Mario Bros Movie", "Super Mario Bros Movie (Animation)"],
+    "Debut_year": "1985"
+  },
+  {
+    "ID": 17,
+    "Name": "Luigi",
+    "Universe": "Nintendo",
+    "Power_level": "70",
+    "Equipment": "Vacuum, Courage, Dark-Light Device, Game Boy Horror Strobulb",
+    "Species": "human",
+    "Game": "Mario",
+    "Movies": "Super Mario Bros Movie, Super Mario Bros Movie (Animation)", 
+    "Debut_year": 1985
+  },
+  {
+    "ID": 18,
+    "Name": "Sonic",
+    "Universe": "SEGA",
+    "Power_level": "85",
+    "Equipment": "Speed, Rings", 
+    "Species": "Hedgehog",
+    "Game": "Sonic",
+    "Movies": ["Sonic (2020)", "Sonic 2 (2022)", "Sonic 3 (2024)"],
+    "debut_year": "1990"
+  },
+  {
+    "ID": 19,
+    "Name": "Thanos",
+    "Universe": "Marvel",
+    "Power_level": "99",
+    "Equipment": "Infinity Gauntlet, Armor, Double-Edged Sword", 
+    "Species": "Titan",
+    "Movies": ["Avengers, Infinity War","Endgame"],
+    "Debut_year": "1973"
+  },
+  {
+    "ID": 20,
+    "Name": "Grogu",
+    "Universe": "STAR WARS",
+    "Power_level": "50",
+    "Equipment": "Force, cuteness",
+    "Species": "unknown (yoda species)",
+    "Movies": "The Mandalorian",
+    "Debut_year": "2019"
+  },
+  {
+
+    "ID": 22,
+    "Name": "Sasuke Uchiha",
+    "Universe": "Naruto",
+    "Power_level": 91,
+    "Equipment": "Sharingan, Sword, Fuuma Shuriken, Amaterasu, Susanoo, Chidori", 
+    "Species": "Human",
+    "Movies": "The Last Naruto: O Filme, Gekijōban Naruto Shippuden: Hi no Ishi wo Tsugumono, Boruto: Naruto the Movie, Gekijōban Naruto Shippuden: Kizuna", 
+    "Debut_year": "1999"
+
+  },
+  {
+    "ID": 23,
+    "Name": "Luffy",
+    "Universe": "One Piece",
+    "Power_level": "Indefinite",
+    "Equipment": "Straw Hat, Devil Fruit Powers, Elasticity, Immunity, Awakening", 
+    "Species": "Human",
+    "Movies": "One Piece: Red, One Piece: Stampede, One Piece: Strong World, One Piece : Gold",
+    "Debut_year": "1997"
+  },
+  {
+    "ID": 25,
+    "Name": "Megatron",
+    "Universe": "Transformers",
+    "Power_level": "90",
+    "Equipment": "Fusion Cannon, Evil Plans, Energon Mace, Alternate Vehicle Modes",
+    "Species": "Decepticon",
+    "Movies": ["Transformers (2007)", "Dark of the Moon", "Transformers: Revenge of the Fallen"],
+    "Debut_year": "1984"
+  },
+  {
+    "ID": 26,
+    "Name": "Eleven",
+    "Universe": "Stranger Things",
+    "Power_level": "85",
+    "Equipment": "Telekinesis, Eggos, Kiddie Pool, Blindfold", 
+    "Species": "Human",
+    "Series": "Stranger Things",
+    "Debut_year": 2016
+  },
+  {
+  
+    "ID": 27,
+    "Name": "Homer Simpson",
+    "Universe": "Simpsons", 
+    "Power_level": "35",
+    "Equipment": "Donuts, Beer",
+    "Species": "Human (cartoon)",
+    "Movies": "The Simpsons Movie",
+    "Debut_year": 1987
+  },
+  {
+    "ID": 28,
+    "Name": "Spider-Gwen",
+    "Universe": "Marvel",
+    "Power_level": 84,
+    "Equipment": "Spider Powers, Hoodie, Web-Wings, Web-Shooters",
+    "Species": "Human",
+    "Movies": ["Across the Spider-Verse", "Spider-Man: Into the Spider-Verse"],
+    "Debut_year": 2014
+  },
+  {
+    "ID": 29,
+    "Name": "Pikachu",
+    "Universe": "Pokémon",
+    "Power_level": "75",
+    "Equipment": "Thunderbolt, Cuteness, Electric, Light Ball, Quick Attack, Electro Web", 
+    "Species": "Electric Mouse",
+    "Movies": ["Detective Pikachu", "Mewtwo Strikes Back", "The Movie 2000", "Spell of the Unown"], 
+    "Debut_year": 1996
+  },
+  {
+    "ID": 30,
+    "Name": "Aang",
+    "Universe": "Avatar (Animation)",
+    "Power_level": "90",
+    "Equipment": "Staff, Glider, Air Nomad shaving tool, Airbender staff",
+    "Species": "Human",
+    "Movies": "Aang: The Last Airbender, Animated Series", 
+    "Debut_year": 2005
+  },
+  {
+    "ID": 31,
+    "Name": "Katara",
+    "Universe": "Avatar (Animation)",
+    "Power_level": "85",
+    "Equipment": "Waterbending, Power Fist, Blade of Selves",
+    "Species": "Human",
+    "Movies": "Animated series, The Last Airbender",
+    "Debut_year": 2005
+  },
+  {
+    "ID": 32,
+    "Name": "Sokka",
+    "Universe": "Avatar (Animation)",
+    "Power_level": "80",
+    "Equipment": "Boomerang, Sarcasm, Meteor Sword, Jaw Blade",
+    "Species": "Human",
+    "Movies" : "Aang: The Last Airbender, Animated Series",
+    "Debut_year": 2005
+  },
+  {
+    "ID": 33,
+    "Name": "Ash Ketchum",
+    "Universe": "Pokémon",
+    "Power_level": "80",
+    "Equipment": "Pokeballs, Backpack, Hat, Pokédex, Backpack", 
+    "Species": "Human",
+    "Movies": ["Pokémon: I Choose You!, Mewtwo Strikes Back"],
+    "Debut_year": 1997
+  },
+  {  
+    "ID": 35,
+    "Name": "Sephiroth",
+    "Universe": "final fantasy",
+    "Power_level": "99",
+    "Equipment": "Masamune sword, one wing",
+    "Species": "Human(?)",
+    "Movies": "Advent Children",
+    "Debut_year": 1997
+  },
+  {
+    "ID": 36,
+    "Name": "Black Panther",
+    "Universe": "MARVEL",
+    "Power_level": "90",
+    "Equipment": "Vibranium Suit,Claws, Nanotech",
+    "Species": "Human",
+    "Movies": ["Black Panther","Avengers Infinity War", "Avengers : End Game"],
+    "Debut_year": 1966
+  },
+  {
+    "ID": 37,
+    "Name": "Diana Prince",
+    "Alias" : "Wonder Woman", 
+    "Universe": "DC",
+    "Power_level": "95",
+    "Equipment": "Lasso of truth, Sword, Shield, Bracelets of Submission, Sword of Athena, Sword of Athena",
+    "Species": "Amazon Demigoddess",
+    "Movies": ["Wonder Woman 1, Wonder Woman 2, Justice League, Snyder Cut"],
+    "Debut_year": 1941
+  },
+  {
+    "ID": 38,
+    "Name": "The Flash",
+    "Universe": "DC Comics",
+    "Power_level": "90",
+    "Equipment": "Speedforce, Flash Ring, Flash Suit, Golden Boots, Cosmic Treadmill",   
+    "Species": "Human",
+    "Movies": ["Justice League, Snyder Cut The Flash"],
+    "Debut_year": 1940
+  },
+  {
+    "ID": 39,
+    "Name": "Shrek",
+    "Universe": "DreamWorks",
+    "Power_level": "80",
+    "Equipment": "Strenght",
+    "Species": "Ogre",
+    "Movies": ["Shrek","Shrek 2","Shrek 3, sherk 4"],
+    "Debut_year": 2001
+  },
+  {
+    "ID": 40,
+    "Name": "Donkey",
+    "Universe": "DreamWorks",
+    "Power_level": "55",
+    "Equipment": "Humor,Funny" , 
+    "Species": "Donkey",
+    "Movies": ["Shrek","Shrek 2", "Shrek 3, sherk 4"],
+    "Debut_year": 2001
+  },
+  {
+    "ID": 41,
+    "Name": "Neo",
+    "Universe": "Matrix",
+    "Power_level": "Indefinite",
+    "Equipment": "Martial Arts, Code vision",
+    "Species": "Human (The One)",
+    "Movies": ["Matrix","Matrix Reloaded","Matrix Revolutions" , "Matrix Resurrections"],
+    "Debut_year": 1999
+  },
+  {
+    "ID": 42,
+    "Name": "Trinity",
+    "Universe": "Matrix",
+    "Power_level": "80",
+    "Equipment": "Guns, Martial Arts",
+    "Species": "Human",
+    "Movies": ["Matrix","Matrix Reloaded","Matrix Revolutions" , "Matrix Resurrections"],
+    "Debut_year": 1999
+  },
+  {
+    "ID": 43,
+    "Name": "Agent Smith",
+    "Universe": "Matrix",
+    "Power_level": "90",
+    "Equipment": "Virus Powers", 
+    "Species": "AI program", 
+    "Movies": "Matrix",
+    "Debut_year": 1999
+  },
+  {
+    "ID": 44,
+    "Name": "Hermione Granger",
+    "Universe": "Wizarding world",
+    "Power_level": "90",
+    "Equipment": "Wand, Intelligence",
+    "Species": "Human",
+    "Movies": ["Sorcerer's Stone","Deathly Hallows", "Chamber of Secrets", "Prisoner of Azkaban", "Goblet of Fire", "Order of the Phoenix", "Half-Blood Prince"],
+    "Debut_year": 1997
+  },
+  {
+    "ID": 45,
+    "Name": "Sauron",
+    "Universe": "Middle Earth",
+    "Power_level": "95",
+    "Equipment": "One ring, Darkness, Battle Armor, Mace of Sauron, War Helm of Sauron ou Sauron Helmet",
+    "Species": "Maia",
+    "Movies": ["Fellowship of the Ring, The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King, The Hobbit: An Unexpected Journey,The Hobbit: The Desolation of Smaug, The Hobbit: The Battle of the Five Armies"],
+    "Debut_year": 1954
+  },
+  {
+
+    "ID": 46, 
+    "Name": "Riri Willians",
+    "Universe": "Marvel",
+    "Power_level": "65",
+    "Equipment": "Armor, AI assistant, Tecnology",
+    "Species": "Human",
+    "Movies": ["Black Panther: Wakanda Forever"],
+    "Series" : "Iron Heart", 
+    "Debut_year": 2016
+  },
+  {
+    "ID": 48,
+    "Name": "Kratos",
+    "Universe": "God Of War ",
+    "Power_level": "100",
+    "Equipment": ["Blades of chaos","Leviathan axe","Shield"],
+    "Species": "God",
+    "Series": "God Of War",
+    "Game" : ["God Of War"],
+    "Debut_year": 2005
+  },
+  {
+    "ID": 49,
+    "Name": "Lara Croft",
+    "Universe": "Tomb Raider",
+    "Power_level": "80",
+    "Equipment": "Guns, Backpack, Climbing axe",
+    "Species": "Human",
+    "Movies": ["Tomb Raider","Cradle of Life"],
+    "Game": "Tomb Raider",
+    "Debut_year": 1996
+  },
+  {
+    "ID": 50,
+    "Name": "Geralt of rivia",
+    "Universe": "The Witcher ",
+    "Power_level": "90",
+    "Equipment": "Silver Sword, Steel Sword, Alchemical Potions, Specialized Armor",
+    "Species": "Mutant Human",
+    "Movies": [ "The Witcher (Netflix)"],
+    "Series" : "The Witcher", 
+    "Debut_year": 2007
+ },
+  {
+    "ID": 51,
+    "Name": "Naruto uzumaki",
+    "Universe": "Naruto",
+    "Power_level": "90",
+    "Equipment": "kunai, hakra, Rasengan, Kyuubi",
+    "Species": "Human (Jinchuriki)",
+    "Movies": ["The Last: Naruto", "O Confronto Ninja no País da Neve",
+    "As Ruínas Fantasmas nos Confins da Terra", "Guardiões do Reino da Lua Crescente", "Naruto Shippuden: O Filme",
+    "Laços", "Herdeiros da Vontade do Fogo", "A Torre Perdida", "Prisão de Sangue", "Road to Ninja: Naruto the Movie ", "The Last: Naruto the Movie ", "Boruto: Naruto the Movie"],
+    "Debut_year": 1999
+
+    },
+  {
+    "ID": 52,
+    "Name": "Son Goku",
+    "Universe": "Dragon Ball Z, Dragon Ball Super",
+    "Power-level": "Indefinite",
+    "Equipment": "Senzu, Kintoun, Bastão Mágico",
+    "Species" : "Saiyajin",
+    "Movies": ["Battle of Gods", "Resurrection F", "O Homem Mais Forte do Mundo", "O Retorno dos Androides", "Dragon Ball Super: Broly"],
+    "Debut_year": 1984
+  },
+  {
+    "ID": 53,
+    "Name": "Leia Organa",
+    "Universe": "Star Wars",
+    "Power_level": 75,
+    "Equipment": "Blaster, Leadership, Lightsaber, Blaster Pistol", 
+    "Species": "Human",
+    "Movies": ["A New Hope, Return of the Jedi, Return of the Jedi, The Force Awakens, The Last Jedi , The Rise of Skywalker"],
+    "Debut_year": 1977
+
+ },
+  {
+    "ID": 54,
+    "Name": "Optimus Prime",
+    "Universe": "Transformers",
+    "Power_level": "90",
+    "Equipment": "Ion blaster, Energy axe",
+    "species": "Cybertronian ",
+    "movies": ["Transformers","Bumblebee", "Energon sword", "Plasma rifles"],
+    "debut_year": 1984
+
+  },
+  {
+    "ID": 57,
+    "Name": "Samus Aran",
+    "Universe": "Metroid",
+    "Power_level": "84",
+    "Equipment": "Power Suit, Arm cannon, Morph Ball, Varia Suit, Gravity Suit, Fusion Suit", 
+    "Species": "Human",
+    "Movies": "Null",
+    "Debut_year": 1986
+  },
+  {
+
+    "_id": 58,
+    "Name": "Ezio Auditore",
+    "Universe": "Assassins Creed",
+    "Power_level": "90",
+    "Equipment": "Hidden blades, Sword of Altaïr, Darts, Smoke Bombs, Crossbow",
+    "Species": "Human", 
+    "Movies": ["Assassin's Creed (2016)"],
+    "Debut_year": 2009
+  },
+  {
+
+    "ID": 59,
+    "Name": "Rick Sanchez",
+    "Universe": "Rick and Morty",
+    "Power_level": "Indefinite",
+    "Equipment": "Portal Gun, Flask, Freeze Ray, Dream inceptor, Shrink Ray, Dark Matter", 
+    "Species": "Human",
+    "Movies": ["Rick and Morty (Animation)"], 
+    "Debut_year": 2013
+  },
+  {
+
+    "ID": 60,
+    "Name": "Morty Smith",
+    "Universe": "Rick and Morty ",
+    "Power_level": "40",
+    "Equipment": "Nervous, Energy",
+    "Species": "Human",
+    "Movies": ["Rick and Morty (Animation)"], 
+    "Debut_year": 2013
+  },
+  {
+    "ID": 61,
+    "Name": "Aloy",
+    "Universe":"Horizon Zero Dawn",
+    "Power_level":"85",
+    "Equipment": "Bow, Spear, Focus device, Tools",
+    "Species": "Hylian",
+    "Movies": "Null ",
+    "Debut_year": 2017
+  },
+  {
+
+    "ID": 62,
+    "Name": "Cloud strife",
+    "Universe": "Final Fantasy VII",
+    "Power_level": "87",
+    "Equipment":"Buster Sword, Hardedge, Rune Blade",
+    "Species": "Human",
+    "Movies": ["Advent children"],
+    "Debut_year": 1997
+  },
+  {
+
+    "ID": 63,
+    "Name": "Ellie",
+    "Universe": "The Last of us",
+    "Power_level": "80",
+    "Equipment": "Knife, Revolver, Immunity",
+    "Species": "Human",
+    "Movies": ["The Last of Us (HBO)"], 
+    "Debut_year": 2013
+  },
+  {
+
+    "ID": 64,
+    "Name": "Joel Miller",
+    "Universe": "The Last of us",
+    "Power_level": 85,
+    "Equipment": "Rifle, Brutal Strength",
+    "Species": "Human",
+    "Movies": [ "The Last of Us (HBO)"],
+    "Debut_year": 2013
+  },
+  {
+
+    "ID": 65,
+    "Name": "Master yoda",
+    "Universe": "Star Wars",
+    "Power_level": "90",
+    "Equipment": "Lightsaber, Force Wisdom, Gimer Stick", 
+    "Species": "Yoda Species",
+    "Movies": ["Empire Strikes Back","Attack of the Clones", "Return of the Jedi", "Revenge of the Sith", "The Last Jedi", "The Phantom Menace"],
+    "Debut_year": 1980
+  },
+  {
+
+    "ID": 66,
+    "Name": "Tony Stark (Zombie)",
+    "Universe": "Marvel What If",
+    "Power_level": "75",
+    "Equipment": "Armor,Hunger",
+    "Species": "Undead Human",
+    "Movies": ["What If?"],
+    "Debut_year": 2021
+  },
+  {
+    "ID": 69,
+    "Name": "Megaman",
+    "Universe": "Capcom Games",
+    "Power_level": "75",
+    "Equipment": "Mega Buster, Armor, Sub-Tanks", 
+    "Species": "Android",
+    "Movies": "Null",
+    "Game": "Megaman", 
+    "Debut_year": 1987
+  },
+  {
+    "ID": 70,
+    "Name": "John Wick",
+    "Universe": "John Wick",
+    "Power_level": 85,
+    "Equipment": "Guns, Suit",
+    "Species": "Human",
+    "Movies": ["John Wick 1","John Wick 2", "John Wick 3","John Wick 4"],
+    "Debut_year": 2014
+  },
+  {
+
+    "ID": 71,
+    "Name": "Saitama",
+    "Universe": "One punch man",
+    "Power_level": "Indefinite",
+    "Equipment": "Fists, Cape",
+    "Species": "Human",
+    "Movies":["One Punch Man Series"],
+    "Debut_year": 2012
+  }]
